@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Contemporary Living Room - Assignment 04</title>
+<script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+</head>
+
+<body>
+<a-scene background="color: #E8DED0"
+         renderer="colorManagement: true">
+
+  <!-- LIGHTING -->
+  <a-entity light="type: ambient; intensity: 0.75; color: #FFF1DE"></a-entity>
+  <a-entity light="type: directional; intensity: 1.1; color: #FFE4C4"
+            position="-3 5 3"></a-entity>
+
+  <a-entity light="type: point; intensity: 0.7; distance: 8"
+            position="0 3.5 -2"></a-entity>
+
+  <!-- ROOM FLOOR -->
+  <a-box position="0 -0.08 -3"
+         width="8" height="0.16" depth="7"
+         color="#A88B6D"></a-box>
+
+  <!-- FLOOR WOOD DETAILS -->
+  <a-box position="0 0.01 -1"
+         width="7.8" height="0.02" depth="0.025"
+         color="#806448"></a-box>
+  <a-box position="0 0.01 -2"
+         width="7.8" height="0.02" depth="0.025"
+         color="#806448"></a-box>
+  <a-box position="0 0.01 -3"
+         width="7.8" height="0.02" depth="0.025"
+         color="#806448"></a-box>
+  <a-box position="0 0.01 -4"
+         width="7.8" height="0.02" depth="0.025"
+         color="#806448"></a-box>
+  <a-box position="0 0.01 -5"
+         width="7.8" height="0.02" depth="0.025"
+         color="#806448"></a-box>
+
+  <!-- BACK WALL -->
+  <a-box position="0 2.1 -6.5"
+         width="8" height="4.2" depth="0.18"
+         color="#D8C7B3"></a-box>
+
+  <!-- LEFT WALL -->
+  <a-box position="-4 2.1 -3"
+         width="0.18" height="4.2" depth="7"
+         color="#E0D3C2"></a-box>
+
+  <!-- RIGHT WINDOW WALL -->
+  <a-box position="4 2.1 -3"
+         width="0.18" height="4.2" depth="7"
+         color="#E0D3C2"></a-box>
+
+  <!-- CEILING -->
+  <a-box position="0 4.25 -3"
+         width="8" height="0.15" depth="7"
+         color="#D5C5B1"></a-box>
+
+  <!-- BACK WINDOW FRAME -->
+  <a-box position="0 2.2 -6.36"
+         width="3.1" height="2.8" depth="0.06"
+         color="#F3EDE3"></a-box>
+
+  <a-box position="0 2.2 -6.30"
+         width="2.85" height="2.55" depth="0.025"
+         color="#A9B8B8"></a-box>
+
+  <!-- BACK WINDOW DIVIDERS -->
+  <a-box position="0 2.2 -6.27"
+         width="0.04" height="2.55" depth="0.04"
+         color="#F5EDE1"></a-box>
+  <a-box position="0 2.2 -6.27"
+         width="2.85" height="0.04" depth="0.04"
+         color="#F5EDE1"></a-box>
+
+  <!-- RIGHT LARGE WINDOW -->
+  <a-box position="3.88 2.2 -2.7"
+         width="0.05" height="2.9" depth="5.2"
+         color="#B5C2BF"></a-box>
+
+  <!-- WINDOW MULLIONS -->
+  <a-box position="3.83 2.2 -2.7"
+         width="0.06" height="2.9" depth="0.05"
+         color="#F5EDE1"></a-box>
+  <a-box position="3.83 2.2 -1"
+         width="0.06" height="2.9" depth="0.05"
+         color="#F5EDE1"></a-box>
+  <a-box position="3.83 2.2 -4.3"
+         width="0.06" height="2.9" depth="0.05"
+         color="#F5EDE1"></a-box>
+
+  <!-- CURTAINS BACK WINDOW -->
+  <a-box position="-1.85 2.2 -6.15"
+         width="0.5" height="3.5" depth="0.12"
+         color="#B5A28C"></a-box>
+  <a-box position="1.85 2.2 -6.15"
+         width="0.5" height="3.5" depth="0.12"
+         color="#B5A28C"></a-box>
+
+  <!-- RIGHT CURTAINS -->
+  <a-box position="3.65 2.2 -0.9"
+         width="0.18" height="3.5" depth="0.55"
+         color="#C1B09A"></a-box>
+  <a-box position="3.65 2.2 -4.7"
+         width="0.18" height="3.5" depth="0.55"
+         color="#C1B09A"></a-box>
+
+  <!-- RUG -->
+  <a-box position="0.3 0.035 -3.1"
+         width="5.5" height="0.05" depth="3.5"
+         color="#D6C8B5"></a-box>
+
+  <a-box position="0.3 0.064 -3.1"
+         width="5.2" height="0.012" depth="3.2"
+         color="#E1D6C7"></a-box>
+
+  <!-- CURVED SECTIONAL SOFA: BACK SEGMENT -->
+  <a-box position="0.7 0.52 -5.15"
+         width="3.7" height="0.65" depth="0.85"
+         color="#A96E46"></a-box>
+
+  <a-box position="0.7 1.05 -5.42"
+         width="3.7" height="1.05" depth="0.35"
+         color="#B77A50"></a-box>
+
+  <!-- SOFA RIGHT SEGMENT -->
+  <a-box position="2.45 0.52 -3.8"
+         width="0.9" height="0.65" depth="2.5"
+         color="#A96E46"></a-box>
+
+  <a-box position="2.7 1.05 -3.8"
+         width="0.35" height="1.05" depth="2.5"
+         color="#B77A50"></a-box>
+
+  <!-- SOFA FRONT CURVED END -->
+  <a-cylinder position="2.1 0.5 -2.75"
+              radius="0.65" height="0.75"
+              rotation="0 0 90"
+              color="#A96E46"></a-cylinder>
+
+  <a-sphere position="2.35 0.85 -2.7"
+            radius="0.45"
+            scale="1 1 1.7"
+            color="#B77A50"></a-sphere>
+
+  <!-- SOFA CUSHIONS -->
+  <a-box position="-0.5 1.45 -5.1"
+         width="0.85" height="0.65" depth="0.2"
+         rotation="0 0 -8"
+         color="#6E4838"></a-box>
+
+  <a-box position="0.55 1.45 -5.1"
+         width="0.85" height="0.65" depth="0.2"
+         rotation="0 0 5"
+         color="#D2C4AD"></a-box>
+
+  <a-box position="1.6 1.45 -5.1"
+         width="0.8" height="0.65" depth="0.2"
+         color="#6B573D"></a-box>
+
+  <!-- SCULPTURAL ACCENT CHAIR -->
+  <a-box position="-2.3 0.65 -3.7"
+         width="1.1" height="0.35" depth="0.9"
+         color="#6D4736"></a-box>
+
+  <a-box position="-2.3 1.15 -4.05"
+         width="1.1" height="1.1" depth="0.2"
+         color="#80513C"></a-box>
+
+  <a-box position="-2.3 0.9 -3.25"
+         width="1.25" height="0.15" depth="0.15"
+         color="#80513C"></a-box>
+
+  <!-- ACCENT CHAIR LEGS -->
+  <a-box position="-2.65 0.3 -3.4"
+         width="0.09" height="0.55" depth="0.09"
+         rotation="0 0 -8"
+         color="#54382C"></a-box>
+  <a-box position="-1.95 0.3 -3.4"
+         width="0.09" height="0.55" depth="0.09"
+         color="#54382C"></a-box>
+
+  <!-- OTTOMAN -->
+  <a-cylinder position="-2.2 0.38 -1.5"
+              radius="0.75" height="0.55"
+              color="#80533C"></a-cylinder>
+
+  <a-cylinder position="-2.2 0.7 -1.5"
+              radius="0.77" height="0.15"
+              color="#C6B19A"></a-cylinder>
+
+  <!-- COFFEE TABLE -->
+  <a-box position="0.1 0.55 -2.9"
+         width="1.9" height="0.16" depth="1.15"
+         color="#4F5140"></a-box>
+
+  <!-- TABLE LEGS -->
+  <a-cylinder position="-0.65 0.27 -2.5"
+              radius="0.13" height="0.5"
+              color="#59412F"></a-cylinder>
+  <a-cylinder position="0.85 0.27 -2.5"
+              radius="0.13" height="0.5"
+              color="#59412F"></a-cylinder>
+  <a-cylinder position="-0.65 0.27 -3.3"
+              radius="0.13" height="0.5"
+              color="#59412F"></a-cylinder>
+  <a-cylinder position="0.85 0.27 -3.3"
+              radius="0.13" height="0.5"
+              color="#59412F"></a-cylinder>
+
+  <!-- TABLE DECOR -->
+  <a-cylinder position="0.2 0.72 -2.9"
+              radius="0.16" height="0.16"
+              color="#B7A48B"></a-cylinder>
+
+  <a-box position="-0.4 0.67 -2.9"
+         width="0.4" height="0.06" depth="0.3"
+         color="#8A6A4E"></a-box>
+
+  <!-- SIDE CONSOLE -->
+  <a-box position="-3.25 0.55 -4.4"
+         width="0.45" height="0.65" depth="1.5"
+         color="#92664C"></a-box>
+
+  <!-- WALL ART -->
+  <a-box position="-3.88 2.3 -2.6"
+         width="0.08" height="1.7" depth="1.05"
+         color="#6A302B"></a-box>
+
+  <a-box position="-3.82 2.3 -2.6"
+         width="0.025" height="1.5" depth="0.85"
+         color="#D4BDA5"></a-box>
+
+  <!-- CHECKERED ARCH ACCENTS -->
+  <a-box position="-3.88 1.7 -0.8"
+         width="0.1" height="3.3" depth="0.7"
+         color="#E3D1BC"></a-box>
+
+  <a-box position="-3.8 1.7 -0.8"
+         width="0.06" height="3.1" depth="0.5"
+         color="#593C30"></a-box>
+
+  <!-- ARCH TOP ACCENT -->
+  <a-box position="-3.78 3.35 -0.8"
+         width="0.08" height="0.25" depth="0.7"
+         color="#E3D1BC"></a-box>
+
+  <!-- CEILING CHANDELIER STEM -->
+  <a-cylinder position="0.1 3.85 -3"
+              radius="0.035" height="0.7"
+              color="#806342"></a-cylinder>
+
+  <!-- CHANDELIER ARMS -->
+  <a-box position="0.1 3.5 -3"
+         width="2.4" height="0.05" depth="0.08"
+         color="#9A794D"></a-box>
+
+  <a-box position="0.1 3.65 -3"
+         width="0.08" height="0.05" depth="1.8"
+         color="#9A794D"></a-box>
+
+  <!-- CHANDELIER GLOBES -->
+  <a-sphere position="-1.05 3.35 -3"
+            radius="0.18" color="#E5D0AA"></a-sphere>
+  <a-sphere position="1.25 3.35 -3"
+            radius="0.18" color="#E5D0AA"></a-sphere>
+  <a-sphere position="0.1 3.35 -3.85"
+            radius="0.18" color="#E5D0AA"></a-sphere>
+  <a-sphere position="0.1 3.35 -2.15"
+            radius="0.18" color="#E5D0AA"></a-sphere>
+
+  <!-- CAMERA -->
+  <a-camera position="0 1.6 0"
+            look-controls
+            wasd-controls="acceleration: 10">
+  </a-camera>
+
+</a-scene>
+</body>
+</html>
